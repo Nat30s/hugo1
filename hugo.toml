@@ -1,6 +1,6 @@
 # IMPORTANT for SEO: set this to your real address, e.g. "https://yoursite.pages.dev/".
 # While it is "/", canonical links, share URLs, the sitemap line and article data are left out.
-baseURL = "https://nat30s.github.io/hugo1/"
+baseURL = "/"
 languageCode = "en"
 title = "Simple News"
 theme = "mino"
