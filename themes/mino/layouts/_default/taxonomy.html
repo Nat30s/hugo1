@@ -1,7 +1,0 @@
-{{ define "main" }}
-<div class="wrap"><div class="page">
-  <h1>{{ .Title }}</h1>
-  <p class="lede">Browse posts by topic.</p>
-  <div class="pills">{{ range .Data.Terms.ByCount }}<a class="pill" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}<b>{{ .Count }}</b></a>{{ end }}</div>
-</div></div>
-{{ end }}
