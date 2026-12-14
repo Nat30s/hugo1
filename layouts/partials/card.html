@@ -1,0 +1,11 @@
+<article class="card">
+  {{ with .Params.cover }}<a href="{{ $.RelPermalink }}"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+  <div class="card-body">
+    <div class="meta">
+      {{ with .Params.category }}<a class="cat" href="{{ printf "/category/%s/" (. | urlize) | relURL }}">{{ . }}</a>{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+    </div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </div>
+</article>

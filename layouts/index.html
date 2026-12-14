@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $posts := where site.RegularPages "Section" "posts" }}
+{{ $featured := where $posts "Params.featured" true }}
+{{ with $featured }}
+<h2 class="section-title">Featured</h2>
+<div class="grid">{{ range first 3 . }}{{ partial "card.html" . }}{{ end }}</div>
+{{ end }}
+<h2 class="section-title">Latest</h2>
+<div class="grid">{{ range first 10 $posts }}{{ partial "card.html" . }}{{ end }}</div>
+<p><a href="{{ "/posts/" | relURL }}">All posts →</a></p>
+{{ end }}

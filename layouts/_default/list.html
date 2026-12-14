@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ $paginator := .Paginate .Pages 12 }}
+<div class="grid">{{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}</div>
+{{ template "_internal/pagination.html" . }}
+{{ end }}
