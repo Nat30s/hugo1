@@ -1,0 +1,6 @@
+name = "Mino"
+license = "MIT"
+description = "A quiet, text-first news and notes theme: newest-post hero, dated list with categories, tags, optional contents box, dark mode."
+min_version = "0.120.0"
+[author]
+  name = "Nat"
